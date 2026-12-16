@@ -73,7 +73,7 @@ Both live in `apprentices/` because they cite named people as instances. The `_e
 
 **Monthly 1:1s (check-in prep and write-up):** ask the skill what to bring up with someone. It reads the last ~30 days of their log, the open follow-ups from their last check-in, and anything in `escalations.md` or `team-norms.md` that names them, then drafts the agenda. Afterward, tell it how the conversation went and it files the write-up.
 
-**Eval time (generate form):** ask the skill to generate an eval form for an apprentice. It writes a short cue sheet: cross-competency `Threads` up top, then a few `Talk about` bullets and a `Leans` line per competency, with the full evidence left in their log. Paste in their CTD submission and it copies their picks and flags where they differ from the evidence (`≠`). In the room you check one `Agree with their picks` box per zone (naming any exceptions) and fill `Feedback` and their answers.
+**Eval time (generate form):** ask the skill to generate an eval form for an apprentice. It writes a short cue sheet: cross-competency `Threads` up top, then a few `Talk about` bullets and a `Leans` line per competency, with the full evidence left in their log. Paste in their CTD submission and it copies their picks and flags where they differ from the evidence (`≠`). In the room you add ` ✗` to the end of any descriptor line you disagree with (no mark = agreed) and fill `Feedback` and their answers.
 
 ## A note on evidence
 
