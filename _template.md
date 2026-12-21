@@ -26,6 +26,17 @@ Trend: `↑` improving, `→` steady, `↓` slipping.
 
 ---
 
+## NAR Coaching
+
+National Apprenticeship Recognition, mapped in `nar-rubric.md`. Portal isn't writable from our side, items flip from eval box counts. Portal synced <YYYY-MM-DD>: <N> of 21.
+
+**Bring up** (descriptor still unchecked, or only met through your ✗):
+- <criterion> (<descriptor>, <latest answer>): <evidence refs>. <coaching point>
+
+**Portal behind** (descriptor already checked, flips on its own): <criteria>
+
+---
+
 ## Review Summaries
 
 Dated summaries written at each formal review. Newest on top. Each pulls from the observation log and places the apprentice on the rubric with evidence.
